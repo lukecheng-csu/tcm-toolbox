@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>中医体质自测 | 1分钟测出你是九种体质中的哪一种</title>
+<meta name="description" content="免费在线中医体质自测，36 道题 1 分钟测出你是平和质、阳虚、阴虚、痰湿、湿热、血瘀、气郁、特禀还是气虚体质，附大白话调理建议。">
+<meta name="keywords" content="中医体质测试,体质自测,九种体质,阳虚,痰湿,湿热,气虚,血瘀,气郁,特禀体质,体质测试">
+<meta property="og:title" content="中医体质自测 | 1分钟测出你的体质">
+<meta property="og:description" content="36 道题，1 分钟，测出你是九种体质中的哪一种，附大白话调理建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --paper:#f6f1e6;
+  --card:#fffdf7;
+  --ink:#2f2a24;
+  --ink-soft:#6f665a;
+  --cinnabar:#b03a2e;
+  --cinnabar-deep:#8e2e24;
+  --line:#e3d9c6;
+  --gold:#a6863c;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{
+  font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  background:var(--paper);
+  color:var(--ink);
+  min-height:100vh;
+  line-height:1.7;
+}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 60px}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:28px 24px;
+  box-shadow:0 2px 10px rgba(60,45,20,.06);
+}
+.seal{
+  display:inline-block;
+  width:44px;height:44px;line-height:44px;text-align:center;
+  background:var(--cinnabar);color:#fff;
+  border-radius:8px;font-size:20px;font-weight:700;
+  margin-bottom:14px;
+}
+h1{font-size:26px;letter-spacing:2px;margin-bottom:8px}
+.sub{color:var(--ink-soft);font-size:14px;margin-bottom:18px}
+.btn{
+  display:block;width:100%;
+  background:var(--cinnabar);color:#fff;
+  border:none;border-radius:10px;
+  padding:14px;font-size:17px;letter-spacing:4px;
+  font-family:inherit;cursor:pointer;
+  transition:background .2s;
+}
+.btn:hover{background:var(--cinnabar-deep)}
+.btn.ghost{
+  background:transparent;color:var(--cinnabar);
+  border:1px solid var(--cinnabar);
+}
+.facts{display:flex;gap:10px;margin:20px 0 22px}
+.fact{
+  flex:1;text-align:center;
+  background:var(--paper);border-radius:10px;
+  padding:10px 4px;font-size:13px;color:var(--ink-soft);
+}
+.fact b{display:block;font-size:18px;color:var(--cinnabar)}
+.tips{font-size:12px;color:var(--ink-soft);margin-top:16px}
+hr{border:none;border-top:1px dashed var(--line);margin:20px 0}
+
+/* 问卷 */
+.qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.qnum{font-size:13px;color:var(--ink-soft)}
+.qback{background:none;border:none;color:var(--cinnabar);font-family:inherit;font-size:14px;cursor:pointer;padding:4px}
+.bar{height:6px;background:var(--paper);border-radius:3px;overflow:hidden;margin-bottom:26px}
+.bar i{display:block;height:100%;background:var(--cinnabar);border-radius:3px;transition:width .25s}
+.qtext{font-size:20px;margin-bottom:26px;min-height:60px}
+.opts{display:flex;flex-direction:column;gap:12px}
+.opt{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:14px 16px;
+  font-family:inherit;font-size:16px;color:var(--ink);
+  cursor:pointer;text-align:left;
+  transition:all .15s;
+}
+.opt:hover{border-color:var(--cinnabar)}
+.opt.picked{background:var(--cinnabar);color:#fff;border-color:var(--cinnabar)}
+
+/* 结果 */
+.rbanner{text-align:center;padding:26px 0 6px}
+.rlabel{font-size:13px;color:var(--ink-soft);letter-spacing:6px}
+.rname{font-size:36px;font-weight:700;color:var(--cinnabar);letter-spacing:6px;margin:8px 0 2px}
+.rtag{font-size:14px;color:var(--ink-soft)}
+.badge{
+  display:inline-block;margin-top:10px;
+  background:var(--paper);border:1px solid var(--line);
+  border-radius:999px;padding:4px 14px;font-size:13px;color:var(--gold);
+}
+.rdesc{font-size:15px;color:var(--ink-soft);margin:18px 0}
+.advice h3{font-size:16px;letter-spacing:3px;margin-bottom:12px;color:var(--cinnabar)}
+.advice li{
+  list-style:none;position:relative;
+  padding:9px 0 9px 24px;font-size:15px;
+  border-bottom:1px dashed var(--line);
+}
+.advice li::before{
+  content:"";position:absolute;left:4px;top:17px;
+  width:8px;height:8px;background:var(--cinnabar);border-radius:2px;
+}
+.bars{margin:22px 0}
+.brow{display:flex;align-items:center;margin-bottom:8px;font-size:13px}
+.brow .bn{width:64px;color:var(--ink-soft);flex-shrink:0}
+.brow .bt{flex:1;height:10px;background:var(--paper);border-radius:5px;overflow:hidden}
+.brow .bt i{display:block;height:100%;background:var(--gold);border-radius:5px}
+.brow.top .bt i{background:var(--cinnabar)}
+.brow .bv{width:38px;text-align:right;color:var(--ink-soft)}
+.share-box{
+  background:var(--paper);border-radius:10px;
+  padding:14px;font-size:14px;color:var(--ink-soft);margin:18px 0;
+}
+.foot{margin-top:26px;font-size:12px;color:var(--ink-soft);text-align:center;line-height:1.9}
+.fade{animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 首页 -->
+  <div id="page-intro" class="card fade">
+    <div class="seal">测</div>
+    <h1>中医体质自测</h1>
+    <div class="sub">依据中华中医药学会《中医体质分类与判定》简化设计</div>
+    <p style="font-size:15px">
+      为什么有人冬天手脚冰凉，有人吃口烧烤就冒痘？<br>
+      因为体质不同。<b>先知道自己是什么体质，调理才不会南辕北辙。</b>
+    </p>
+    <div class="facts">
+      <div class="fact"><b>36</b>道题</div>
+      <div class="fact"><b>1</b>分钟</div>
+      <div class="fact"><b>9</b>种体质</div>
+    </div>
+    <button class="btn" onclick="startQuiz()">开始测试</button>
+    <div class="tips">· 答案没有对错，凭最近半年的真实状态选<br>· 测试结果仅供健康参考，不构成医疗诊断</div>
+  </div>
+
+  <!-- 问卷 -->
+  <div id="page-quiz" class="card fade hide">
+    <div class="qhead">
+      <span class="qnum" id="qnum">第 1 / 36 题</span>
+      <button class="qback" onclick="prevQ()">← 上一题</button>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="qtext" id="qtext"></div>
+    <div class="opts" id="opts"></div>
+  </div>
+
+  <!-- 结果 -->
+  <div id="page-result" class="card fade hide">
+    <div class="rbanner">
+      <div class="rlabel">你的体质是</div>
+      <div class="rname" id="rname"></div>
+      <div class="rtag" id="rtag"></div>
+      <div class="badge" id="rbadge"></div>
+    </div>
+    <hr>
+    <div class="rdesc" id="rdesc"></div>
+    <div class="advice">
+      <h3>给你的大白话调理建议</h3>
+      <ul id="radvice"></ul>
+    </div>
+    <div class="bars" id="bars"></div>
+    <div class="share-box" id="sharebox">
+      把结果转发给家人朋友，测完一起对照调理👇<br>
+      <button class="btn ghost" style="margin-top:12px" onclick="share()">复制分享文案</button>
+    </div>
+    <button class="btn ghost" onclick="location.reload()">重新测一次</button>
+    <div class="foot">
+      中医体质自测 · 简化版问卷，参考《中医体质分类与判定》标准<br>
+      仅供健康参考，不构成医疗诊断 · 身体不适请及时就医
+    </div>
+  </div>
+
+</div>
+
+<script>
+"use strict";
+// ---------- 数据 ----------
+var DIMS = [
+  {key:"pinghe", name:"平和质", normal:true, items:[
+    "我精力充沛，不太容易觉得累",
+    "我说话声音洪亮有力",
+    "我睡眠不错，能一觉睡到天亮",
+    "我对季节、天气变化的适应比较快"
+  ]},
+  {key:"yangxu", name:"阳虚质", tag:"怕冷星人", desc:"身体火力不足：怕冷、手脚凉、吃凉的容易不舒服，大便偏稀。女性还常有痛经、腰腹凉。", advice:[
+    "早上晒晒后背 15 分钟，免费补阳气",
+    "管住生冷：冰饮、冰品、大量凉性水果少吃",
+    "温性食物吃起来：姜、羊肉、桂圆、韭菜",
+    "睡前用热水泡脚 15 分钟",
+    "别熬夜，23 点前睡觉，熬夜最耗阳气"
+  ], items:[
+    "我手脚发凉，尤其天冷的时候",
+    "我比别人怕冷，穿得也比别人多",
+    "我吃了凉的东西（冷饮、冰品）容易不舒服",
+    "我容易拉肚子，尤其吃了凉的、油腻的之后"
+  ]},
+  {key:"yinxu", name:"阴虚质", tag:"缺水上火型", desc:"体内津液不足：手脚心发热、口干咽干、皮肤干、容易失眠心烦。", advice:[
+    "辛辣、烧烤、油炸先戒一阵子",
+    "润燥食物：银耳、百合、梨、鸭肉",
+    "熬夜最伤阴，别再报复性熬夜了",
+    "运动选温和的（散步、太极），大汗淋漓反而伤阴"
+  ], items:[
+    "我经常觉得手脚心发热，或脸上阵阵发热",
+    "我容易口干咽干，总想喝水",
+    "我皮肤偏干，嘴唇也容易干",
+    "我容易失眠多梦、心里烦"
+  ]},
+  {key:"qixu", name:"气虚质", tag:"电量不足型", desc:"能量不够用：容易疲乏、说话没力气、稍微动动就出汗气喘，还容易感冒。", advice:[
+    "别硬扛剧烈运动，先从散步、八段锦开始",
+    "补气食物：山药、小米、红枣、黄芪炖汤（用黄芪先问过医生）",
+    "饭吃七分饱，给脾胃省点力气",
+    "睡够觉再谈养生，缺觉的人补啥都白搭"
+  ], items:[
+    "我容易疲乏，没精神",
+    "我说话声音低弱，懒得说话",
+    "我稍微活动一下就出汗、气喘",
+    "我比别人容易感冒"
+  ]},
+  {key:"tanshi", name:"痰湿质", tag:"湿气重型", desc:"湿气囤在体内：身体发沉、肚子松软肥满、脸上头上出油多、痰多。体重也容易超标。", advice:[
+    "甜腻、油炸、冷饮是湿气最大的帮凶，先减量",
+    "祛湿食物：薏米、赤小豆、冬瓜、陈皮煮水",
+    "每天快走 30 分钟，微微出汗就是排湿",
+    "晚饭吃早点、吃少点，睡前别再加餐"
+  ], items:[
+    "我感觉身体沉重、不轻松，像裹了湿毛巾",
+    "我腹部肥满松软，肚子上的肉偏多",
+    "我额头或脸上油脂分泌多",
+    "我嘴里常有黏黏的感觉，痰多"
+  ]},
+  {key:"shire", name:"湿热质", tag:"火里带湿", desc:"湿和热搅在一起：面部油光、容易长痘、口苦口臭、大便黏、小便黄。", advice:[
+    "火锅、烧烤、冰啤酒这套组合先停一停",
+    "清热利湿：绿豆、苦瓜、冬瓜、莲子",
+    "脸上冒痘和熬夜强相关，先早睡三天看看",
+    "运动出汗后别马上灌冰水"
+  ], items:[
+    "我面部或鼻部有油腻感或油光",
+    "我容易长痘痘或疮疖",
+    "我感觉口苦、嘴里有异味",
+    "我大便黏滞不爽，小便颜色偏黄"
+  ]},
+  {key:"xueyu", name:"血瘀质", tag:"循环不畅型", desc:"血液运行不畅：脸色晦暗、容易出瘀斑、黑眼圈重、口唇偏暗，身体某处常有固定位置的疼痛。", advice:[
+    "活血食物：山楂、黑木耳、玫瑰花茶",
+    "久坐是血瘀的最大推手，每小时起身活动几分钟",
+    "注意保暖——寒则血凝，越冷越堵",
+    "有固定位置的疼痛，务必就医排查，别拖着"
+  ], items:[
+    "我皮肤容易出现瘀斑，碰一下就青一块",
+    "我面色晦暗，或有褐斑、黑眼圈重",
+    "我的口唇颜色偏暗",
+    "我常有莫名的疼痛，而且位置固定"
+  ]},
+  {key:"qiyu", name:"气郁质", tag:"憋屈型", desc:"气机不畅：常闷闷不乐、容易紧张焦虑、胸闷爱叹气，咽喉总觉得有东西堵着（但检查没问题）。", advice:[
+    "疏肝理气茶：玫瑰花、陈皮、佛手泡水",
+    "每天出门走走晒晒太阳，情绪怕暗不怕光",
+    "有事找人说出来，憋着最伤身体",
+    "八段锦、瑜伽这类舒缓运动比闷头跑步更对症"
+  ], items:[
+    "我经常闷闷不乐、情绪低落",
+    "我容易紧张、焦虑、多愁善感",
+    "我容易叹气，或觉得胸闷",
+    "我咽喉总像有东西堵着，咽不下去也吐不出来"
+  ]},
+  {key:"tebin", name:"特禀质", tag:"敏感型", desc:"过敏体质：容易过敏性鼻炎、湿疹、荨麻疹，对药物、食物、花粉、气味都容易起反应。", advice:[
+    "记一本「过敏日记」，找出自己的雷区",
+    "花粉季、尘螨高发环境少凑热闹",
+    "饮食温和，别频繁尝试新奇「发物」",
+    "严重过敏务必就医，别硬扛"
+  ], items:[
+    "我容易过敏（鼻炎、湿疹、荨麻疹）",
+    "我对药物、食物、花粉或气味容易起过敏反应",
+    "我皮肤容易起荨麻疹（风团）",
+    "我常无缘无故打喷嚏、流鼻涕、鼻塞"
+  ]}
+];
+var SCALE = ["没有", "很少", "有时", "经常", "总是"];
+
+// 展平题目
+var QUESTIONS = [];
+DIMS.forEach(function(d){
+  d.items.forEach(function(t){
+    QUESTIONS.push({dim:d.key, text:t});
+  });
+});
+
+// ---------- 状态 ----------
+var answers = new Array(QUESTIONS.length).fill(0);
+var idx = 0;
+
+function $(id){ return document.getElementById(id); }
+function show(page){
+  ["page-intro","page-quiz","page-result"].forEach(function(p){
+    $(p).classList.add("hide");
+  });
+  var el = $(page);
+  el.classList.remove("hide");
+  el.classList.remove("fade");
+  void el.offsetWidth;
+  el.classList.add("fade");
+}
+
+function startQuiz(){
+  idx = 0;
+  renderQ();
+  show("page-quiz");
+  window.scrollTo(0,0);
+}
+
+function renderQ(){
+  var q = QUESTIONS[idx];
+  $("qnum").textContent = "第 " + (idx+1) + " / " + QUESTIONS.length + " 题";
+  $("bar").style.width = Math.round((idx)/QUESTIONS.length*100) + "%";
+  $("qtext").textContent = q.text;
+  var box = $("opts");
+  box.innerHTML = "";
+  SCALE.forEach(function(label, i){
+    var b = document.createElement("button");
+    b.className = "opt" + (answers[idx] === i+1 ? " picked" : "");
+    b.textContent = label;
+    b.onclick = function(){ pick(i+1); };
+    box.appendChild(b);
+  });
+}
+
+function pick(v){
+  answers[idx] = v;
+  // 选中效果再进下一题
+  var box = $("opts").children;
+  for(var i=0;i<box.length;i++){ box[i].classList.remove("picked"); }
+  box[v-1].classList.add("picked");
+  setTimeout(function(){
+    if(idx < QUESTIONS.length - 1){
+      idx++;
+      renderQ();
+    } else {
+      computeResult();
+    }
+  }, 180);
+}
+
+function prevQ(){
+  if(idx > 0){ idx--; renderQ(); }
+  else { show("page-intro"); }
+}
+
+// ---------- 计算 ----------
+function computeResult(){
+  var scores = {};
+  DIMS.forEach(function(d){
+    var raw = 0, n = d.items.length;
+    QUESTIONS.forEach(function(q, i){
+      if(q.dim === d.key) raw += answers[i] || 3;
+    });
+    scores[d.key] = Math.round((raw - n) / (n * 4) * 100);
+  });
+
+  // 主导体质判定
+  var pinghe = scores.pinghe;
+  var worst = DIMS.filter(function(d){ return !d.normal; })
+    .sort(function(a,b){ return scores[b.key] - scores[a.key]; });
+  var top = worst[0], second = worst[1];
+  var topScore = scores[top.key];
+
+  var name, badge, tag, desc, advice;
+  if(pinghe >= 60 && topScore < 30){
+    name = "平和质"; badge = "恭喜，底子不错";
+    tag = "身体状态比较平衡";
+    desc = "九种体质里最让人羡慕的一种：精力、睡眠、适应力都在线。你要做的不是调理，而是守住——规律作息、饮食有节、心态平和，别折腾它。";
+    advice = ["守住三件套：睡够、吃对、别熬","换季别贪凉贪燥，顺应天气","每年换季时来复测一次，看看有没有跑偏"];
+  } else {
+    name = top.name;
+    tag = top.tag;
+    if(topScore >= 40){ badge = "判定符合 " + name; }
+    else if(topScore >= 30){ badge = "倾向 " + name; }
+    else { badge = "各维度较均衡，接近平和"; }
+    desc = top.desc;
+    advice = top.advice;
+  }
+  // 带第二体质提示
+  if(topScore >= 30 && second && scores[second.key] >= 30 && !(pinghe>=60 && topScore<30)){
+    desc += " 另外，你还有" + (scores[second.key]>=40?"明显的":"轻度的") + second.name + "倾向，调理时可以一并照顾。";
+  }
+
+  $("rname").textContent = name;
+  $("rtag").textContent = tag || "";
+  $("rbadge").textContent = badge;
+  $("rdesc").textContent = desc;
+  var ul = $("radvice");
+  ul.innerHTML = "";
+  (advice || []).forEach(function(a){
+    var li = document.createElement("li");
+    li.textContent = a;
+    ul.appendChild(li);
+  });
+
+  // 各维度分数条
+  var barsBox = $("bars");
+  barsBox.innerHTML = "";
+  DIMS.forEach(function(d){
+    var row = document.createElement("div");
+    row.className = "brow" + (d.name === name ? " top" : "");
+    row.innerHTML = '<span class="bn">'+d.name+'</span>'
+      + '<span class="bt"><i style="width:'+Math.min(scores[d.key],100)+'%"></i></span>'
+      + '<span class="bv">'+scores[d.key]+'</span>';
+    barsBox.appendChild(row);
+  });
+
+  window._shareText = "我用「中医体质自测」测出来了：" + name
+    + (tag ? "（" + tag + "）" : "")
+    + "。你是九种体质里的哪一种？1 分钟测一下 → " + location.href;
+
+  show("page-result");
+  window.scrollTo(0,0);
+}
+
+function share(){
+  var t = window._shareText || document.title + " " + location.href;
+  var done = function(){
+    var box = $("sharebox");
+    box.style.borderColor = "var(--cinnabar)";
+    setTimeout(function(){ box.style.borderColor = "transparent"; }, 800);
+  };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(done, function(){ fallbackCopy(t); done(); });
+  } else {
+    fallbackCopy(t); done();
+  }
+}
+function fallbackCopy(t){
+  var ta = document.createElement("textarea");
+  ta.value = t;
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>
