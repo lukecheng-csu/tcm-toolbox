@@ -60,6 +60,8 @@ tcm-toolbox/
 - [x] 10 篇长尾词文章 + 文章列表页 + sitemap.xml
 - [x] 已推送公开仓库 lukecheng-csu/tcm-toolbox，GitHub Pages 已开启
 - [x] SITE_URL 已设为 GitHub Pages 域名（articles/build.py）
+- [x] 自定义域名上线：https://tizhi.cloudworkflowdone.com （Cloudflare 橙云代理 → GitHub Pages，大陆直连可达）
+- [ ] 换正式短域名时：Cloudflare 加记录 + build.py 改 SITE_URL 重跑 + Pages 改 cname
 - [ ] 备选：腾讯云 CloudBase 静态托管（国内访问快，但需备案域名）
 - [ ] 上线后提交 Google Search Console + 百度站长平台收录（带上 sitemap.xml）
 - [ ] 流量稳定后申请 Google AdSense，挂广告位（现有 11 个内容页起步，后续按 Search Console 数据补词）
