@@ -7,7 +7,7 @@ tcm-toolbox 文章生成器
 """
 import os, json
 
-SITE_URL = "https://lukecheng.github.io/tcm-toolbox/"  # TODO: 上线后改成真实域名
+SITE_URL = "https://lukecheng-csu.github.io/tcm-toolbox/articles/"
 TOOL_REL = "../01-tizhi-check/index.html"
 
 # ---------------- 文章内容 ----------------

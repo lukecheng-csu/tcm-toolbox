@@ -58,8 +58,8 @@ tcm-toolbox/
 
 - [x] 工具页 01 完成
 - [x] 10 篇长尾词文章 + 文章列表页 + sitemap.xml
-- [ ] 建公开 GitHub 仓库并推送（GitHub Pages 免费托管 + 域名权重起步）
-- [ ] 上线后把 `articles/build.py` 里的 `SITE_URL` 改成真实域名，重跑生成
+- [x] 已推送公开仓库 lukecheng-csu/tcm-toolbox，GitHub Pages 已开启
+- [x] SITE_URL 已设为 GitHub Pages 域名（articles/build.py）
 - [ ] 备选：腾讯云 CloudBase 静态托管（国内访问快，但需备案域名）
 - [ ] 上线后提交 Google Search Console + 百度站长平台收录（带上 sitemap.xml）
 - [ ] 流量稳定后申请 Google AdSense，挂广告位（现有 11 个内容页起步，后续按 Search Console 数据补词）
