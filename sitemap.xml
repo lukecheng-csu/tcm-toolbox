@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/</loc><priority>1.0</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/shire-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/tanshi-tizhi-jianfei.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/yangxu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/yinxu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/qixu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/xueyu-tizhi-zhengzhuang.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/qiyu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/tebin-tizhi-guomin.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/jiuzhong-tizhi-duizhao.html</loc><priority>0.8</priority></url>
-<url><loc>https://lukecheng-csu.github.io/tcm-toolbox/articles/pinghe-tizhi-zenme-baochi.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/</loc><priority>1.0</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/01-tizhi-check/index.html</loc><priority>0.9</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/shire-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/tanshi-tizhi-jianfei.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/yangxu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/yinxu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/qixu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/xueyu-tizhi-zhengzhuang.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/qiyu-tizhi-zenme-tiaoli.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/tebin-tizhi-guomin.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/jiuzhong-tizhi-duizhao.html</loc><priority>0.8</priority></url>
+<url><loc>https://tizhi.cloudworkflowdone.com/articles/pinghe-tizhi-zenme-baochi.html</loc><priority>0.8</priority></url>
 </urlset>

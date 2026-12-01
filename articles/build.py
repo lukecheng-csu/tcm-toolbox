@@ -7,7 +7,7 @@ tcm-toolbox 文章生成器
 """
 import os, json
 
-SITE_URL = "https://lukecheng-csu.github.io/tcm-toolbox/articles/"
+SITE_URL = "https://tizhi.cloudworkflowdone.com/articles/"
 TOOL_REL = "../01-tizhi-check/index.html"
 
 # ---------------- 文章内容 ----------------
@@ -371,7 +371,9 @@ def index_html(all_slugs):
     return "\n".join(h)
 
 def sitemap_xml(all_slugs):
-    rows = ['<url><loc>' + SITE_URL + '</loc><priority>1.0</priority></url>']
+    root = SITE_URL[:-len("articles/")]  # 站点首页
+    rows = ['<url><loc>' + root + '</loc><priority>1.0</priority></url>',
+            '<url><loc>' + root + '01-tizhi-check/index.html</loc><priority>0.9</priority></url>']
     for a in all_slugs:
         rows.append('<url><loc>' + SITE_URL + a["slug"] + '.html</loc><priority>0.8</priority></url>')
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + '\n</urlset>'
