@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Free TCM Body Type Quiz | Find Your Constitution in 1 Minute</title>
+<meta name="description" content="A free 36-question TCM constitution quiz. Find out if you are Yang Deficient, Phlegm-Damp, Damp-Heat, Blood Stasis and more — with simple, practical tips for each type.">
+<meta name="keywords" content="tcm body type quiz,tcm constitution test,yin deficiency,yang deficiency,phlegm damp,damp heat,blood stasis,qi stagnation,tcm quiz">
+<meta property="og:title" content="Free TCM Body Type Quiz | Find Your Constitution in 1 Minute">
+<meta property="og:description" content="36 questions, 1 minute. Discover your TCM constitution and get simple, practical tips.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --paper:#f6f1e6; --card:#fffdf7; --ink:#2f2a24; --ink-soft:#6f665a;
+  --cinnabar:#b03a2e; --cinnabar-deep:#8e2e24; --line:#e3d9c6; --gold:#a6863c;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{
+  font-family:Georgia,"Times New Roman","Noto Serif SC","Songti SC",serif;
+  background:var(--paper);color:var(--ink);
+  min-height:100vh;line-height:1.7;
+}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 24px;box-shadow:0 2px 10px rgba(60,45,20,.06)}
+.seal{display:inline-block;width:44px;height:44px;line-height:44px;text-align:center;background:var(--cinnabar);color:#fff;border-radius:8px;font-size:18px;font-weight:700;margin-bottom:14px}
+h1{font-size:26px;margin-bottom:8px;line-height:1.4}
+.sub{color:var(--ink-soft);font-size:14px;margin-bottom:18px}
+.btn{display:block;width:100%;background:var(--cinnabar);color:#fff;border:none;border-radius:10px;padding:14px;font-size:17px;letter-spacing:.5px;font-family:inherit;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--cinnabar-deep)}
+.btn.ghost{background:transparent;color:var(--cinnabar);border:1px solid var(--cinnabar)}
+.facts{display:flex;gap:10px;margin:20px 0 22px}
+.fact{flex:1;text-align:center;background:var(--paper);border-radius:10px;padding:10px 4px;font-size:13px;color:var(--ink-soft)}
+.fact b{display:block;font-size:18px;color:var(--cinnabar)}
+.tips{font-size:12px;color:var(--ink-soft);margin-top:16px}
+hr{border:none;border-top:1px dashed var(--line);margin:20px 0}
+.qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.qnum{font-size:13px;color:var(--ink-soft)}
+.qback{background:none;border:none;color:var(--cinnabar);font-family:inherit;font-size:14px;cursor:pointer;padding:4px}
+.bar{height:6px;background:var(--paper);border-radius:3px;overflow:hidden;margin-bottom:26px}
+.bar i{display:block;height:100%;background:var(--cinnabar);border-radius:3px;transition:width .25s}
+.qtext{font-size:19px;margin-bottom:26px;min-height:60px}
+.opts{display:flex;flex-direction:column;gap:12px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-family:inherit;font-size:16px;color:var(--ink);cursor:pointer;text-align:left;transition:all .15s}
+.opt:hover{border-color:var(--cinnabar)}
+.opt.picked{background:var(--cinnabar);color:#fff;border-color:var(--cinnabar)}
+.rbanner{text-align:center;padding:26px 0 6px}
+.rlabel{font-size:13px;color:var(--ink-soft);letter-spacing:3px;text-transform:uppercase}
+.rname{font-size:32px;font-weight:700;color:var(--cinnabar);margin:8px 0 2px;line-height:1.3}
+.rtag{font-size:14px;color:var(--ink-soft);font-style:italic}
+.badge{display:inline-block;margin-top:10px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:13px;color:var(--gold)}
+.rdesc{font-size:15px;color:var(--ink-soft);margin:18px 0}
+.advice h3{font-size:16px;letter-spacing:1px;margin-bottom:12px;color:var(--cinnabar);text-transform:uppercase}
+.advice li{list-style:none;position:relative;padding:9px 0 9px 24px;font-size:15px;border-bottom:1px dashed var(--line)}
+.advice li::before{content:"";position:absolute;left:4px;top:17px;width:8px;height:8px;background:var(--cinnabar);border-radius:2px}
+.bars{margin:22px 0}
+.brow{display:flex;align-items:center;margin-bottom:8px;font-size:13px}
+.brow .bn{width:130px;color:var(--ink-soft);flex-shrink:0}
+.brow .bt{flex:1;height:10px;background:var(--paper);border-radius:5px;overflow:hidden}
+.brow .bt i{display:block;height:100%;background:var(--gold);border-radius:5px}
+.brow.top .bt i{background:var(--cinnabar)}
+.brow .bv{width:38px;text-align:right;color:var(--ink-soft)}
+.share-box{background:var(--paper);border-radius:10px;padding:14px;font-size:14px;color:var(--ink-soft);margin:18px 0}
+.foot{margin-top:26px;font-size:12px;color:var(--ink-soft);text-align:center;line-height:1.9}
+.fade{animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hide{display:none}
+.lang{position:absolute;top:14px;right:14px;font-size:13px}
+.lang a{color:var(--ink-soft);text-decoration:none}
+header.pos{position:relative}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Intro -->
+  <div id="page-intro" class="card fade">
+    <div class="seal">TCM</div>
+    <h1>What's Your TCM Body Type?</h1>
+    <div class="sub">A simplified quiz based on the TCM Constitution Classification standard (China)</div>
+    <p style="font-size:15px">
+      Why do some people always feel cold while others break out after one BBQ dinner?<br>
+      In Traditional Chinese Medicine it comes down to your <b>body type (constitution)</b>.<br>
+      Find yours first — then you'll know which way to adjust.
+    </p>
+    <div class="facts">
+      <div class="fact"><b>36</b> questions</div>
+      <div class="fact"><b>1</b> minute</div>
+      <div class="fact"><b>9</b> body types</div>
+    </div>
+    <button class="btn" onclick="startQuiz()">Start the Quiz</button>
+    <div class="tips">· No right or wrong answers — just go with how you've felt over the past 6 months<br>· For wellness reference only, not medical advice</div>
+  </div>
+
+  <!-- Quiz -->
+  <div id="page-quiz" class="card fade hide">
+    <div class="qhead">
+      <span class="qnum" id="qnum">Question 1 / 36</span>
+      <button class="qback" onclick="prevQ()">← Back</button>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="qtext" id="qtext"></div>
+    <div class="opts" id="opts"></div>
+  </div>
+
+  <!-- Result -->
+  <div id="page-result" class="card fade hide">
+    <div class="rbanner">
+      <div class="rlabel">Your body type is</div>
+      <div class="rname" id="rname"></div>
+      <div class="rtag" id="rtag"></div>
+      <div class="badge" id="rbadge"></div>
+    </div>
+    <hr>
+    <div class="rdesc" id="rdesc"></div>
+    <div class="advice">
+      <h3>Simple tips for your type</h3>
+      <ul id="radvice"></ul>
+    </div>
+    <div class="bars" id="bars"></div>
+    <div class="share-box" id="sharebox">
+      Share your result and challenge a friend 👇<br>
+      <button class="btn ghost" style="margin-top:12px" onclick="share()">Copy Share Text</button>
+    </div>
+    <button class="btn ghost" onclick="location.reload()">Take It Again</button>
+    <div class="foot">
+      TCM Body Type Quiz · simplified version of the TCM Constitution Classification standard<br>
+      For wellness reference only — not medical advice. See a doctor if you feel unwell.
+    </div>
+  </div>
+
+</div>
+
+<script>
+"use strict";
+var DIMS = [
+  {key:"pinghe", name:"Balanced", cn:"Ping He · 平和", normal:true, items:[
+    "I have plenty of energy and rarely feel tired",
+    "My voice is strong and clear",
+    "I sleep well through the night",
+    "I adapt easily to changes in season or weather"
+  ]},
+  {key:"yangxu", name:"Yang Deficiency", cn:"Yang Xu · 阳虚", tag:"the always-cold type",
+   desc:"Your inner fire is low: you feel cold easily, your hands and feet are often icy, cold drinks upset your stomach, and stools tend to be loose. Women often notice period pain and a cold lower belly.",
+   advice:[
+    "Get morning sun on your back for 15 minutes — free energy recharge",
+    "Cut iced drinks, ice cream and large amounts of raw fruit",
+    "Eat warming foods: ginger, lamb, longan, chives",
+    "Soak your feet in hot water for 15 minutes before bed",
+    "Sleep before 11 pm — late nights drain your inner fire"
+   ], items:[
+    "My hands and feet are often cold",
+    "I feel colder than others and wear more layers",
+    "Cold drinks or icy food upset my stomach",
+    "I often have loose stools, especially after cold or greasy food"
+   ]},
+  {key:"yinxu", name:"Yin Deficiency", cn:"Yin Xu · 阴虚", tag:"the overheated & dry type",
+   desc:"Your body is running low on 'fluids': hot palms and soles, facial flushing, dry mouth and skin, restless nights. Note — this is not real 'internal heat', so cooling herbal tea won't fix it; you need to moisten, not purge.",
+   advice:[
+    "Ease off spicy food, BBQ and deep-fried dishes",
+    "Eat moistening foods: snow fungus soup, lily bulb, pear, duck",
+    "Late nights are your #1 enemy — they burn your fluids",
+    "Choose gentle exercise (walking, tai chi); heavy sweating drains yin"
+   ], items:[
+    "My palms and soles often feel hot, or my face flushes",
+    "My mouth and throat often feel dry; I always want water",
+    "My skin is dry and my lips chap easily",
+    "I have trouble sleeping or feel restless at night"
+   ]},
+  {key:"qixu", name:"Qi Deficiency", cn:"Qi Xu · 气虚", tag:"the low-battery type",
+   desc:"Your energy factory is underperforming: you tire easily, your voice is weak, light activity makes you sweat and pant, and you catch colds first.",
+   advice:[
+    "Start with gentle exercise: walking, Baduanjin — don't push hard",
+    "Eat qi-building foods: Chinese yam, millet congee, red dates",
+    "Stop eating at 70% full to give your digestion a break",
+    "Fix sleep first — no supplement can repay a sleep debt"
+   ], items:[
+    "I tire easily and lack energy",
+    "My voice is weak and I don't feel like talking",
+    "I sweat and get short of breath after light activity",
+    "I catch colds more easily than others"
+   ]},
+  {key:"tanshi", name:"Phlegm-Damp", cn:"Tan Shi · 痰湿", tag:"the damp & heavy type",
+   desc:"Dampness is piling up inside: a heavy, sluggish body, a soft belly, oily skin and lots of phlegm. Weight tends to creep up — not because you eat more, but because your metabolism is sluggish.",
+   advice:[
+    "Cut sugar, fried food and cold drinks first — they feed dampness",
+    "Try coix seed (job's tears), red bean and winter melon soups",
+    "Walk briskly 30 minutes daily until you sweat lightly — sweat drains dampness",
+    "Eat dinner early and light; no late-night snacks"
+   ], items:[
+    "My body feels heavy and sluggish, like wearing a wet towel",
+    "My belly is soft and plump",
+    "My forehead or face is oily",
+    "My mouth often feels sticky and I have lots of phlegm"
+   ]},
+  {key:"shire", name:"Damp-Heat", cn:"Shi Re · 湿热", tag:"the oily & inflamed type",
+   desc:"Damp and heat are tangled together: oily shiny face, easy breakouts, bitter taste in the mouth, sticky stools and dark urine.",
+   advice:[
+    "Pause the hotpot–BBQ–cold-beer combo",
+    "Eat cooling foods: mung beans, bitter melon, winter melon, lotus seeds",
+    "Late nights and breakouts go hand in hand — sleep early and watch your skin thank you",
+    "Don't chug ice water right after a sweaty workout"
+   ], items:[
+    "My face or nose looks oily and shiny",
+    "I get pimples or breakouts easily",
+    "My mouth tastes bitter or has an odor",
+    "My stools are sticky and hard to flush; my urine is dark yellow"
+   ]},
+  {key:"xueyu", name:"Blood Stasis", cn:"Xue Yu · 血瘀", tag:"the slow-circulation type",
+   desc:"Blood flow is sluggish: easy bruising, dull complexion with dark spots, heavy dark circles, dark lips, and aches that always show up in the same fixed spots.",
+   advice:[
+    "Eat circulation-friendly foods: hawthorn, black fungus, rose tea",
+    "Stand up and move a few minutes every hour — sitting is the enemy",
+    "Keep warm: cold literally congeals blood flow",
+    "Persistent pain in one fixed spot → see a doctor, don't just self-treat"
+   ], items:[
+    "I bruise easily — a small bump leaves a dark mark",
+    "My complexion is dull, with dark spots or heavy dark circles",
+    "My lips look dark or purplish",
+    "I have unexplained aches that always appear in the same spot"
+   ]},
+  {key:"qiyu", name:"Qi Stagnation", cn:"Qi Yu · 气郁", tag:"the stressed & stuck type",
+   desc:"Emotions get stuck and the body keeps the receipts: frequent low moods, sighing, chest tightness, and a lump-in-the-throat feeling that tests can't explain.",
+   advice:[
+    "Sip rose tea or dried tangerine peel (chenpi) tea",
+    "Get outside into sunlight every day — moods fear darkness",
+    "Talk it out with someone; bottling it up is the worst option",
+    "Try gentle exercise: Baduanjin, yoga, stretching"
+   ], items:[
+    "I often feel down, gloomy or low",
+    "I'm easily anxious, tense or sentimental",
+    "I sigh a lot or feel tightness in my chest",
+    "Something feels stuck in my throat, but tests show nothing wrong"
+   ]},
+  {key:"tebin", name:"Allergic (Inherited)", cn:"Te Bing · 特禀", tag:"the sensitive type",
+   desc:"An over-vigilant immune system: allergic rhinitis, eczema or hives, and reactions to foods, pollen, smells or medications.",
+   advice:[
+    "Keep an allergy diary to map out your triggers",
+    "Avoid pollen seasons and dusty environments",
+    "Eat mild foods; go slow on shellfish, alcohol and spicy dishes",
+    "For serious reactions, always carry your medication and see a doctor"
+   ], items:[
+    "I get allergies (rhinitis, eczema or hives)",
+    "I react to medications, foods, pollen or smells",
+    "My skin breaks out in hives easily",
+    "I sneeze or get a runny nose for no obvious reason"
+   ]}
+];
+var SCALE = ["Never","Rarely","Sometimes","Often","Always"];
+
+var QUESTIONS = [];
+DIMS.forEach(function(d){
+  d.items.forEach(function(t){ QUESTIONS.push({dim:d.key, text:t}); });
+});
+
+var answers = new Array(QUESTIONS.length).fill(0);
+var idx = 0;
+
+function $(id){ return document.getElementById(id); }
+function show(page){
+  ["page-intro","page-quiz","page-result"].forEach(function(p){ $(p).classList.add("hide"); });
+  var el = $(page);
+  el.classList.remove("hide");
+  el.classList.remove("fade");
+  void el.offsetWidth;
+  el.classList.add("fade");
+}
+
+function startQuiz(){ idx = 0; renderQ(); show("page-quiz"); window.scrollTo(0,0); }
+
+function renderQ(){
+  var q = QUESTIONS[idx];
+  $("qnum").textContent = "Question " + (idx+1) + " / " + QUESTIONS.length;
+  $("bar").style.width = Math.round(idx/QUESTIONS.length*100) + "%";
+  $("qtext").textContent = q.text;
+  var box = $("opts");
+  box.innerHTML = "";
+  SCALE.forEach(function(label, i){
+    var b = document.createElement("button");
+    b.className = "opt" + (answers[idx] === i+1 ? " picked" : "");
+    b.textContent = label;
+    b.onclick = function(){ pick(i+1); };
+    box.appendChild(b);
+  });
+}
+
+function pick(v){
+  answers[idx] = v;
+  var box = $("opts").children;
+  for(var i=0;i<box.length;i++){ box[i].classList.remove("picked"); }
+  box[v-1].classList.add("picked");
+  setTimeout(function(){
+    if(idx < QUESTIONS.length - 1){ idx++; renderQ(); }
+    else { computeResult(); }
+  }, 180);
+}
+
+function prevQ(){
+  if(idx > 0){ idx--; renderQ(); }
+  else { show("page-intro"); }
+}
+
+function computeResult(){
+  var scores = {};
+  DIMS.forEach(function(d){
+    var raw = 0, n = d.items.length;
+    QUESTIONS.forEach(function(q, i){ if(q.dim === d.key) raw += answers[i] || 3; });
+    scores[d.key] = Math.round((raw - n) / (n * 4) * 100);
+  });
+
+  var pinghe = scores.pinghe;
+  var others = DIMS.filter(function(d){ return !d.normal; })
+    .sort(function(a,b){ return scores[b.key] - scores[a.key]; });
+  var top = others[0], second = others[1];
+  var topScore = scores[top.key];
+
+  var name, badge, tag, desc, advice;
+  if(pinghe >= 60 && topScore < 30){
+    name = "Balanced"; badge = "Congrats — great foundation";
+    tag = "everything in equilibrium";
+    desc = "The most enviable of the nine types: energy, sleep and adaptability all online. You don't need fixing — you need to keep it: regular sleep, moderate meals, a calm mind. And don't mess with it by over-supplementing.";
+    advice = ["Keep the trio: enough sleep, sensible food, no burnout","Adjust with the seasons — don't fight the weather","Re-take this quiz every season to catch early drift"];
+  } else {
+    name = top.name;
+    tag = top.tag;
+    if(topScore >= 40){ badge = "Matches " + name; }
+    else if(topScore >= 30){ badge = "Tendency toward " + name; }
+    else { badge = "Fairly even profile, close to Balanced"; }
+    desc = top.desc;
+    advice = top.advice;
+  }
+  if(topScore >= 30 && second && scores[second.key] >= 30 && !(pinghe >= 60 && topScore < 30)){
+    desc += " You also show a " + (scores[second.key] >= 40 ? "strong" : "mild") + " tendency toward " + second.name + " — worth addressing together.";
+  }
+
+  $("rname").textContent = name;
+  $("rtag").textContent = tag || "";
+  $("rbadge").textContent = badge;
+  $("rdesc").textContent = desc;
+  var ul = $("radvice");
+  ul.innerHTML = "";
+  (advice || []).forEach(function(a){
+    var li = document.createElement("li");
+    li.textContent = a;
+    ul.appendChild(li);
+  });
+
+  var barsBox = $("bars");
+  barsBox.innerHTML = "";
+  DIMS.forEach(function(d){
+    var row = document.createElement("div");
+    row.className = "brow" + (d.name === name ? " top" : "");
+    row.innerHTML = '<span class="bn">'+d.name+'</span>'
+      + '<span class="bt"><i style="width:'+Math.min(scores[d.key],100)+'%"></i></span>'
+      + '<span class="bv">'+scores[d.key]+'</span>';
+    barsBox.appendChild(row);
+  });
+
+  window._shareText = "I took the free TCM Body Type Quiz — my type: " + name
+    + (tag ? " (" + tag + ")" : "")
+    + ". Find yours in 1 minute → " + location.href;
+
+  show("page-result");
+  window.scrollTo(0,0);
+}
+
+function share(){
+  var t = window._shareText || document.title + " " + location.href;
+  var done = function(){
+    var box = $("sharebox");
+    box.style.borderColor = "var(--cinnabar)";
+    setTimeout(function(){ box.style.borderColor = "transparent"; }, 800);
+  };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(done, function(){ fallbackCopy(t); done(); });
+  } else {
+    fallbackCopy(t); done();
+  }
+}
+function fallbackCopy(t){
+  var ta = document.createElement("textarea");
+  ta.value = t;
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>

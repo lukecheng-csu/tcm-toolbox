@@ -373,7 +373,8 @@ def index_html(all_slugs):
 def sitemap_xml(all_slugs):
     root = SITE_URL[:-len("articles/")]  # 站点首页
     rows = ['<url><loc>' + root + '</loc><priority>1.0</priority></url>',
-            '<url><loc>' + root + '01-tizhi-check/index.html</loc><priority>0.9</priority></url>']
+            '<url><loc>' + root + '01-tizhi-check/index.html</loc><priority>0.9</priority></url>',
+            '<url><loc>' + root + 'en/index.html</loc><priority>0.9</priority></url>']
     for a in all_slugs:
         rows.append('<url><loc>' + SITE_URL + a["slug"] + '.html</loc><priority>0.8</priority></url>')
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + '\n</urlset>'
