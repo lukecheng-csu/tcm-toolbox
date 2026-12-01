@@ -1,5 +1,7 @@
 # tcm-toolbox · 中医工具箱
 
+**线上地址：https://tizhi.cloudworkflowdone.com**
+
 把「免费在线小工具」做成 ToC 流量入口：工具免费好用 → SEO + 社媒带来持续搜索流量 → 广告 / 联盟佣金 / 导流变现。
 
 ## 选题路线图
