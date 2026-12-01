@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中医工具箱 | 1分钟测出你的体质，附大白话调理方案</title>
+<meta name="description" content="免费在线中医体质自测：36 道题测出九种体质中你是哪一种，附大白话调理建议。湿热、痰湿、阳虚、阴虚、气虚、血瘀、气郁、特禀体质调理指南。">
+<meta name="keywords" content="中医体质测试,体质自测,九种体质,湿热体质,痰湿体质,阳虚,阴虚">
+<meta property="og:title" content="中医工具箱 | 1分钟测出你的体质">
+<meta property="og:description" content="36 道题测出你是九种体质中的哪一种，附大白话调理建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --paper:#f6f1e6; --card:#fffdf7; --ink:#2f2a24; --ink-soft:#6f665a;
+  --cinnabar:#b03a2e; --cinnabar-deep:#8e2e24; --line:#e3d9c6; --gold:#a6863c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  background:var(--paper);color:var(--ink);
+  min-height:100vh;line-height:1.8;
+}
+.wrap{max-width:680px;margin:0 auto;padding:24px 18px 60px}
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:30px 26px;
+  box-shadow:0 2px 10px rgba(60,45,20,.06);
+}
+.seal{
+  display:inline-block;width:48px;height:48px;line-height:48px;text-align:center;
+  background:var(--cinnabar);color:#fff;border-radius:8px;
+  font-size:22px;font-weight:700;margin-bottom:14px;
+}
+h1{font-size:28px;letter-spacing:2px;margin-bottom:8px}
+.sub{color:var(--ink-soft);font-size:14px;margin-bottom:20px}
+.lead{font-size:15px;margin-bottom:24px}
+.entry{
+  display:flex;align-items:center;gap:16px;
+  background:var(--paper);border:1px solid var(--line);
+  border-radius:12px;padding:18px 20px;margin-bottom:14px;
+  text-decoration:none;color:var(--ink);
+  transition:border-color .15s;
+}
+.entry:hover{border-color:var(--cinnabar)}
+.entry .ic{font-size:28px;flex-shrink:0}
+.entry .t b{font-size:17px;letter-spacing:1px}
+.entry .t p{font-size:13px;color:var(--ink-soft);margin-top:2px}
+.entry.hot{background:#fff;border-left:4px solid var(--cinnabar)}
+.entry.hot .t b{color:var(--cinnabar)}
+.btn{
+  display:block;width:100%;text-align:center;
+  background:var(--cinnabar);color:#fff;text-decoration:none;
+  border-radius:10px;padding:15px;font-size:17px;letter-spacing:4px;
+  margin:24px 0 6px;
+}
+.btn:hover{background:var(--cinnabar-deep)}
+.facts{display:flex;gap:10px;margin:22px 0}
+.fact{flex:1;text-align:center;background:var(--paper);border-radius:10px;padding:10px 4px;font-size:13px;color:var(--ink-soft)}
+.fact b{display:block;font-size:18px;color:var(--cinnabar)}
+footer{margin-top:26px;font-size:12px;color:var(--ink-soft);text-align:center;line-height:1.9}
+footer a{color:var(--ink-soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="seal">医</div>
+    <h1>中医工具箱</h1>
+    <div class="sub">免费 · 免注册 · 手机直接用</div>
+    <p class="lead">
+      为什么有人冬天手脚冰凉，有人吃口烧烤就冒痘？<br>
+      因为<b>体质</b>不同。先知道自己是什么体质，调理才不会南辕北辙。
+    </p>
+    <a class="entry hot" href="01-tizhi-check/index.html">
+      <span class="ic">🩺</span>
+      <span class="t">
+        <b>中医体质自测</b>
+        <p>36 道题 · 1 分钟 · 测出九种体质中你是哪一种</p>
+      </span>
+    </a>
+    <a class="entry" href="articles/index.html">
+      <span class="ic">📖</span>
+      <span class="t">
+        <b>体质调理知识库</b>
+        <p>9 种体质的大白话调理指南：吃什么、怎么动、怎么睡</p>
+      </span>
+    </a>
+    <div class="facts">
+      <div class="fact"><b>36</b>道题</div>
+      <div class="fact"><b>1</b>分钟</div>
+      <div class="fact"><b>9</b>种体质</div>
+      <div class="fact"><b>10</b>篇指南</div>
+    </div>
+    <a class="btn" href="01-tizhi-check/index.html">开始测试</a>
+    <footer>
+      本站内容仅供健康参考，不构成医疗诊断 · 身体不适请及时就医<br>
+      © 2026 <a href="https://github.com/lukecheng-csu/tcm-toolbox">tcm-toolbox</a>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
