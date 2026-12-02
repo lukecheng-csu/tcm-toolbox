@@ -67,9 +67,19 @@ hr{border:none;border-top:1px dashed var(--line);margin:20px 0}
 .lang{position:absolute;top:14px;right:14px;font-size:13px}
 .lang a{color:var(--ink-soft);text-decoration:none}
 header.pos{position:relative}
+.lang-switch{
+  position:fixed;top:14px;right:14px;z-index:99;
+  background:var(--card);border:1px solid var(--cinnabar);color:var(--cinnabar);
+  border-radius:999px;padding:7px 16px;font-size:14px;
+  font-family:inherit;cursor:pointer;text-decoration:none;
+  box-shadow:0 2px 8px rgba(60,45,20,.12);
+  transition:all .15s;
+}
+.lang-switch:hover{background:var(--cinnabar);color:#fff}
 </style>
 </head>
 <body>
+<a class="lang-switch" href="../01-tizhi-check/index.html" title="Switch to Chinese">中文</a>
 <div class="wrap">
 
   <!-- Intro -->
