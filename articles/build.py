@@ -377,6 +377,10 @@ def sitemap_xml(all_slugs):
             '<url><loc>' + root + 'en/index.html</loc><priority>0.9</priority></url>']
     for a in all_slugs:
         rows.append('<url><loc>' + SITE_URL + a["slug"] + '.html</loc><priority>0.8</priority></url>')
+    # 吸收英文文章的 sitemap 片段
+    frag = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "en", "articles", "sitemap-fragment.xml")
+    if os.path.exists(frag):
+        rows += [l.strip() for l in open(frag, encoding="utf-8") if l.strip()]
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + '\n</urlset>'
 
 if __name__ == "__main__":
