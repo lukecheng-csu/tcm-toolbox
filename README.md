@@ -1,5 +1,7 @@
 # tcm-toolbox · 中医工具箱
 
+> 🌿 **English visitors**: Take the **free TCM Body Type Quiz** (1 minute, 9 body types) → **[tizhi.cloudworkflowdone.com/en](https://tizhi.cloudworkflowdone.com/en/index.html)** — or browse the [English body type guides](https://tizhi.cloudworkflowdone.com/en/articles/index.html).
+
 **线上地址：https://tizhi.cloudworkflowdone.com**
 
 把「免费在线小工具」做成 ToC 流量入口：工具免费好用 → SEO + 社媒带来持续搜索流量 → 广告 / 联盟佣金 / 导流变现。
